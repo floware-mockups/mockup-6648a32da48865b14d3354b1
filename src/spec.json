@@ -1,0 +1,380 @@
+{
+  "title": "Monitoraggio dei finanziamenti",
+  "description": "Tieni sotto controllo bandi, atti, scadenze e flussi finanziari, dalla partecipazione alla rendicontazione.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "quadro-finanziamenti",
+      "title": "Quadro dei finanziamenti",
+      "description": "Una vista rapida su scadenze, atti e rendicontazioni da seguire.",
+      "metrics": [
+        {
+          "label": "Finanziamenti aperti",
+          "value": "8"
+        },
+        {
+          "label": "Scadenze entro 30 giorni",
+          "value": "5"
+        },
+        {
+          "label": "Atti da adottare",
+          "value": "4"
+        },
+        {
+          "label": "Rendicontazioni in ritardo",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Finanziamento",
+        "Stato",
+        "Prossima scadenza",
+        "Importo assegnato",
+        "Controllo da fare"
+      ],
+      "rows": [
+        [
+          "Rassegna Lume",
+          "In attesa",
+          "18/09/2026",
+          "€ 42.000",
+          "Verificare atto di partecipazione"
+        ],
+        [
+          "Spazi Vela",
+          "Finanziato",
+          "22/09/2026",
+          "€ 68.000",
+          "Preparare richiesta di acconto"
+        ],
+        [
+          "Percorsi Nubi",
+          "Rendicontazione",
+          "25/09/2026",
+          "€ 31.500",
+          "Caricare spese del primo periodo"
+        ],
+        [
+          "Archivio Seta",
+          "Finanziato",
+          "29/09/2026",
+          "€ 54.000",
+          "Adottare atto di avvio"
+        ],
+        [
+          "Festival Riva",
+          "Da partecipare",
+          "02/10/2026",
+          "—",
+          "Approvare domanda di partecipazione"
+        ],
+        [
+          "Laboratori Brina",
+          "Rendicontazione",
+          "05/10/2026",
+          "€ 27.000",
+          "Controllare giustificativi"
+        ],
+        [
+          "Restauro Lino",
+          "Finanziato",
+          "09/10/2026",
+          "€ 83.000",
+          "Inviare richiesta di saldo"
+        ],
+        [
+          "Sentieri Alba",
+          "In attesa",
+          "12/10/2026",
+          "—",
+          "Verificare requisiti del bando"
+        ]
+      ],
+      "form": [
+        "Finanziamento",
+        "Stato",
+        "Prossima scadenza",
+        "Importo assegnato",
+        "Controllo da fare"
+      ]
+    },
+    {
+      "id": "atti-e-partecipazione",
+      "title": "Atti e partecipazione",
+      "description": "Controlla i provvedimenti necessari prima di inviare una domanda.",
+      "metrics": [
+        {
+          "label": "Domande in preparazione",
+          "value": "3"
+        },
+        {
+          "label": "Atti da approvare",
+          "value": "4"
+        },
+        {
+          "label": "Domande inviate",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Bando",
+        "Atto richiesto",
+        "Responsabile ufficio",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Rassegna Lume",
+          "Delibera di indirizzo",
+          "Ufficio Cultura",
+          "18/09/2026",
+          "Da preparare"
+        ],
+        [
+          "Festival Riva",
+          "Atto di partecipazione",
+          "Ufficio Cultura",
+          "02/10/2026",
+          "Da approvare"
+        ],
+        [
+          "Sentieri Alba",
+          "Verifica requisiti",
+          "Ufficio Lavori",
+          "12/10/2026",
+          "In corso"
+        ],
+        [
+          "Spazi Vela",
+          "Atto di accettazione",
+          "Ufficio Tecnico",
+          "22/09/2026",
+          "Completato"
+        ],
+        [
+          "Archivio Seta",
+          "Determina di avvio",
+          "Ufficio Cultura",
+          "29/09/2026",
+          "Da adottare"
+        ],
+        [
+          "Laboratori Brina",
+          "Domanda di partecipazione",
+          "Ufficio Scuola",
+          "05/10/2026",
+          "Inviata"
+        ],
+        [
+          "Restauro Lino",
+          "Quadro economico",
+          "Ufficio Lavori",
+          "09/10/2026",
+          "Completato"
+        ],
+        [
+          "Percorsi Nubi",
+          "Atto di partecipazione",
+          "Ufficio Cultura",
+          "25/09/2026",
+          "Da controllare"
+        ]
+      ],
+      "form": [
+        "Bando",
+        "Atto richiesto",
+        "Responsabile ufficio",
+        "Scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "scadenze-e-adempimenti",
+      "title": "Scadenze e adempimenti",
+      "description": "Segui le attività da completare dopo l'assegnazione del finanziamento.",
+      "metrics": [
+        {
+          "label": "Attività aperte",
+          "value": "6"
+        },
+        {
+          "label": "In scadenza entro 15 giorni",
+          "value": "3"
+        },
+        {
+          "label": "Completate",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Finanziamento",
+        "Attività",
+        "Data",
+        "Stato",
+        "Verifica"
+      ],
+      "rows": [
+        [
+          "Spazi Vela",
+          "Avvio delle attività",
+          "22/09/2026",
+          "Da fare",
+          "Atto di avvio adottato"
+        ],
+        [
+          "Archivio Seta",
+          "Affidamento del servizio",
+          "29/09/2026",
+          "Da fare",
+          "Procedura conclusa"
+        ],
+        [
+          "Percorsi Nubi",
+          "Invio rendiconto intermedio",
+          "25/09/2026",
+          "In corso",
+          "Spese e ricevute raccolte"
+        ],
+        [
+          "Rassegna Lume",
+          "Invio domanda",
+          "18/09/2026",
+          "In corso",
+          "Allegati richiesti controllati"
+        ],
+        [
+          "Laboratori Brina",
+          "Verifica attività svolte",
+          "05/10/2026",
+          "Da fare",
+          "Attività documentate"
+        ],
+        [
+          "Festival Riva",
+          "Approvazione domanda",
+          "02/10/2026",
+          "Da fare",
+          "Atto firmato"
+        ],
+        [
+          "Restauro Lino",
+          "Chiusura lavori",
+          "09/10/2026",
+          "Completata",
+          "Verbale conservato"
+        ],
+        [
+          "Sentieri Alba",
+          "Controllo requisiti",
+          "12/10/2026",
+          "Completata",
+          "Esito registrato"
+        ]
+      ],
+      "form": [
+        "Finanziamento",
+        "Attività",
+        "Data",
+        "Stato",
+        "Verifica"
+      ]
+    },
+    {
+      "id": "flussi-e-rendiconti",
+      "title": "Flussi e rendiconti",
+      "description": "Registra acconti e saldi e controlla le spese da rendicontare.",
+      "metrics": [
+        {
+          "label": "Acconti da richiedere",
+          "value": "2"
+        },
+        {
+          "label": "Rendiconti da inviare",
+          "value": "3"
+        },
+        {
+          "label": "Spese da verificare",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Finanziamento",
+        "Movimento o rendiconto",
+        "Importo",
+        "Data prevista",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Spazi Vela",
+          "Richiesta di acconto",
+          "€ 20.400",
+          "22/09/2026",
+          "Da richiedere"
+        ],
+        [
+          "Percorsi Nubi",
+          "Rendiconto intermedio",
+          "€ 12.600",
+          "25/09/2026",
+          "Da inviare"
+        ],
+        [
+          "Archivio Seta",
+          "Prima tranche",
+          "€ 27.000",
+          "29/09/2026",
+          "In attesa"
+        ],
+        [
+          "Laboratori Brina",
+          "Verifica delle spese",
+          "€ 8.200",
+          "05/10/2026",
+          "Da controllare"
+        ],
+        [
+          "Restauro Lino",
+          "Richiesta di saldo",
+          "€ 18.000",
+          "09/10/2026",
+          "Da preparare"
+        ],
+        [
+          "Rassegna Lume",
+          "Rendiconto finale",
+          "€ 42.000",
+          "18/10/2026",
+          "Da pianificare"
+        ],
+        [
+          "Festival Riva",
+          "Anticipo previsto",
+          "€ 15.000",
+          "02/11/2026",
+          "Non assegnato"
+        ],
+        [
+          "Sentieri Alba",
+          "Rendiconto finale",
+          "€ 31.000",
+          "12/11/2026",
+          "Da pianificare"
+        ]
+      ],
+      "form": [
+        "Finanziamento",
+        "Movimento o rendiconto",
+        "Importo",
+        "Data prevista",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "cruscotto",
+  "theme": {
+    "palette": "prugna",
+    "fonts": "editoriale"
+  }
+}
