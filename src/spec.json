@@ -640,19 +640,36 @@
   },
   "custom": [
     {
-      "name": "FlagAdempimento",
-      "title": "Flag di completamento",
-      "description": "Consente di completare o riaprire un adempimento con un clic.",
+      "name": "StatoQuadro",
+      "title": "Stato del finanziamento",
+      "description": "Colora lo stato e mantiene la sincronizzazione con gli adempimenti.",
       "role": "cell",
-      "pageId": "scadenze-e-adempimenti",
-      "column": "Adempimento completato"
+      "pageId": "quadro-finanziamenti",
+      "column": "Stato"
     },
     {
-      "name": "SincronizzazioneAdempimenti",
-      "title": "Avanzamento automatico",
-      "description": "Sincronizza lo stato dei finanziamenti con gli adempimenti collegati per CUP, preservando la fase precedente alla concessione.",
-      "role": "section",
-      "position": "bottom"
+      "name": "StatoAtti",
+      "title": "Stato degli atti",
+      "description": "Testo colorato in base al valore corrente dello stato.",
+      "role": "cell",
+      "pageId": "atti-e-partecipazione",
+      "column": "Stato"
+    },
+    {
+      "name": "StatoAdempimenti",
+      "title": "Stato e completamento",
+      "description": "Mostra lo stato colorato e permette di completare o riaprire l'adempimento.",
+      "role": "cell",
+      "pageId": "scadenze-e-adempimenti",
+      "column": "Stato"
+    },
+    {
+      "name": "StatoFlussi",
+      "title": "Stato dei flussi",
+      "description": "Testo colorato in base al valore corrente dello stato.",
+      "role": "cell",
+      "pageId": "flussi-e-rendiconti",
+      "column": "Stato"
     }
   ]
 }
