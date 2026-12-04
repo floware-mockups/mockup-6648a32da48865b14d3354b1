@@ -30,7 +30,10 @@
         "Stato",
         "Prossima scadenza",
         "Importo assegnato",
-        "Controllo da fare"
+        "Controllo da fare",
+        "Area",
+        "CUP",
+        "Stato di riferimento"
       ],
       "rows": [
         [
@@ -38,56 +41,80 @@
           "In attesa",
           "18/09/2026",
           "€ 42.000",
-          "Verificare atto di partecipazione"
+          "Verificare atto di partecipazione",
+          "Amministrativa",
+          "C11A26000010001",
+          "In attesa"
         ],
         [
           "Spazi Vela",
           "Finanziato",
           "22/09/2026",
           "€ 68.000",
-          "Preparare richiesta di acconto"
+          "Preparare richiesta di acconto",
+          "Tecnica",
+          "C11A26000010002",
+          "Finanziato"
         ],
         [
           "Percorsi Nubi",
           "Rendicontazione",
           "25/09/2026",
           "€ 31.500",
-          "Caricare spese del primo periodo"
+          "Caricare spese del primo periodo",
+          "Finanziaria",
+          "C11A26000010003",
+          "Rendicontazione"
         ],
         [
           "Archivio Seta",
           "Finanziato",
           "29/09/2026",
           "€ 54.000",
-          "Adottare atto di avvio"
+          "Adottare atto di avvio",
+          "Amministrativa",
+          "C11A26000010004",
+          "Finanziato"
         ],
         [
           "Festival Riva",
           "Da partecipare",
           "02/10/2026",
           "—",
-          "Approvare domanda di partecipazione"
+          "Approvare domanda di partecipazione",
+          "Amministrativa",
+          "C11A26000010005",
+          "Da partecipare"
         ],
         [
           "Laboratori Brina",
           "Rendicontazione",
           "05/10/2026",
           "€ 27.000",
-          "Controllare giustificativi"
+          "Controllare giustificativi",
+          "Finanziaria",
+          "C11A26000010006",
+          "Rendicontazione"
         ],
         [
           "Restauro Lino",
           "Finanziato",
           "09/10/2026",
           "€ 83.000",
-          "Inviare richiesta di saldo"
+          "Inviare richiesta di saldo",
+          "Tecnica",
+          "C11A26000010007",
+          "Finanziato"
         ],
         [
           "Sentieri Alba",
           "In attesa",
           "12/10/2026",
           "—",
-          "Verificare requisiti del bando"
+          "Verificare requisiti del bando",
+          "Tecnica",
+          "C11A26000010008",
+          "In attesa"
         ]
       ],
       "form": [
@@ -96,7 +123,32 @@
         "Prossima scadenza",
         "Importo assegnato",
         "Controllo da fare"
-      ]
+      ],
+      "behavior": {
+        "v": 1,
+        "rowRules": [
+          {
+            "column": 1,
+            "when": "equals",
+            "value": "Da partecipare",
+            "tone": "info",
+            "label": "Da partecipare"
+          },
+          {
+            "column": 1,
+            "when": "equals",
+            "value": "Finanziato",
+            "tone": "success",
+            "label": "Finanziato"
+          }
+        ],
+        "filters": [
+          {
+            "column": 5,
+            "kind": "values"
+          }
+        ]
+      }
     },
     {
       "id": "atti-e-partecipazione",
@@ -121,7 +173,8 @@
         "Atto richiesto",
         "Responsabile ufficio",
         "Scadenza",
-        "Stato"
+        "Stato",
+        "CUP"
       ],
       "rows": [
         [
@@ -129,56 +182,64 @@
           "Delibera di indirizzo",
           "Ufficio Cultura",
           "18/09/2026",
-          "Da preparare"
+          "Da preparare",
+          "C11A26000010001"
         ],
         [
           "Festival Riva",
           "Atto di partecipazione",
           "Ufficio Cultura",
           "02/10/2026",
-          "Da approvare"
+          "Da approvare",
+          "C11A26000010005"
         ],
         [
           "Sentieri Alba",
           "Verifica requisiti",
           "Ufficio Lavori",
           "12/10/2026",
-          "In corso"
+          "In corso",
+          "C11A26000010008"
         ],
         [
           "Spazi Vela",
           "Atto di accettazione",
           "Ufficio Tecnico",
           "22/09/2026",
-          "Completato"
+          "Completato",
+          "C11A26000010002"
         ],
         [
           "Archivio Seta",
           "Determina di avvio",
           "Ufficio Cultura",
           "29/09/2026",
-          "Da adottare"
+          "Da adottare",
+          "C11A26000010004"
         ],
         [
           "Laboratori Brina",
           "Domanda di partecipazione",
           "Ufficio Scuola",
           "05/10/2026",
-          "Inviata"
+          "Inviata",
+          "C11A26000010006"
         ],
         [
           "Restauro Lino",
           "Quadro economico",
           "Ufficio Lavori",
           "09/10/2026",
-          "Completato"
+          "Completato",
+          "C11A26000010007"
         ],
         [
           "Percorsi Nubi",
           "Atto di partecipazione",
           "Ufficio Cultura",
           "25/09/2026",
-          "Da controllare"
+          "Da controllare",
+          "C11A26000010003"
         ]
       ],
       "form": [
@@ -212,7 +273,11 @@
         "Attività",
         "Data",
         "Stato",
-        "Verifica"
+        "Verifica",
+        "Ambito",
+        "CUP",
+        "Fonte dell’adempimento",
+        "Adempimento completato"
       ],
       "rows": [
         [
@@ -220,56 +285,198 @@
           "Avvio delle attività",
           "22/09/2026",
           "Da fare",
-          "Atto di avvio adottato"
+          "Atto di avvio adottato",
+          "Amministrativa",
+          "C11A26000010002",
+          "Bando regionale «Spazi culturali»",
+          "No"
         ],
         [
           "Archivio Seta",
           "Affidamento del servizio",
           "29/09/2026",
           "Da fare",
-          "Procedura conclusa"
+          "Procedura conclusa",
+          "Amministrativa",
+          "C11A26000010004",
+          "Decreto di concessione n. 214/2026",
+          "No"
         ],
         [
           "Percorsi Nubi",
           "Invio rendiconto intermedio",
           "25/09/2026",
           "In corso",
-          "Spese e ricevute raccolte"
+          "Spese e ricevute raccolte",
+          "Finanziaria",
+          "C11A26000010003",
+          "Convenzione di finanziamento",
+          "No"
         ],
         [
           "Rassegna Lume",
           "Invio domanda",
           "18/09/2026",
           "In corso",
-          "Allegati richiesti controllati"
+          "Allegati richiesti controllati",
+          "Amministrativa",
+          "C11A26000010001",
+          "Avviso pubblico «Percorsi innovativi»",
+          "No"
         ],
         [
           "Laboratori Brina",
           "Verifica attività svolte",
           "05/10/2026",
           "Da fare",
-          "Attività documentate"
+          "Attività documentate",
+          "Amministrativa",
+          "C11A26000010006",
+          "Decreto di assegnazione n. 87/2026",
+          "No"
         ],
         [
           "Festival Riva",
           "Approvazione domanda",
           "02/10/2026",
           "Da fare",
-          "Atto firmato"
+          "Atto firmato",
+          "Amministrativa",
+          "C11A26000010005",
+          "Bando «Comunità in rete»",
+          "No"
         ],
         [
           "Restauro Lino",
           "Chiusura lavori",
           "09/10/2026",
           "Completata",
-          "Verbale conservato"
+          "Verbale conservato",
+          "Amministrativa",
+          "C11A26000010007",
+          "Atto di concessione n. 52/2026",
+          "Sì"
         ],
         [
           "Sentieri Alba",
           "Controllo requisiti",
           "12/10/2026",
           "Completata",
-          "Esito registrato"
+          "Esito registrato",
+          "Amministrativa",
+          "C11A26000010008",
+          "Convenzione attuativa",
+          "Sì"
+        ],
+        [
+          "Spazi Vela",
+          "Richiesta e riscossione dell'acconto",
+          "22/09/2026",
+          "Da fare",
+          "Importo atteso: € 20.400",
+          "Finanziaria",
+          "C11A26000010002",
+          "Bando regionale «Spazi culturali»",
+          "No"
+        ],
+        [
+          "Spazi Vela",
+          "Affidamento e avvio delle attività",
+          "30/09/2026",
+          "Da fare",
+          "Atto di avvio e documentazione conservati",
+          "Amministrativa",
+          "C11A26000010002",
+          "Decreto di concessione n. 214/2026",
+          "No"
+        ],
+        [
+          "Percorsi Nubi",
+          "Rendiconto intermedio e verifica delle spese",
+          "25/09/2026",
+          "In corso",
+          "Spese ammissibili e ricevute raccolte",
+          "Finanziaria",
+          "C11A26000010003",
+          "Convenzione di finanziamento",
+          "No"
+        ],
+        [
+          "Percorsi Nubi",
+          "Conclusione del progetto e relazione finale",
+          "30/11/2026",
+          "Da fare",
+          "Attività realizzate e risultati documentati",
+          "Amministrativa",
+          "C11A26000010003",
+          "Avviso pubblico «Percorsi innovativi»",
+          "No"
+        ],
+        [
+          "Archivio Seta",
+          "Riscossione della prima tranche",
+          "29/09/2026",
+          "In attesa",
+          "Importo atteso: € 27.000",
+          "Finanziaria",
+          "C11A26000010004",
+          "Decreto di assegnazione n. 87/2026",
+          "No"
+        ],
+        [
+          "Archivio Seta",
+          "Conclusione dell'affidamento e avvio del servizio",
+          "15/10/2026",
+          "Da fare",
+          "Procedura e atto di avvio verificati",
+          "Amministrativa",
+          "C11A26000010004",
+          "Bando «Comunità in rete»",
+          "No"
+        ],
+        [
+          "Laboratori Brina",
+          "Rendiconto delle spese e richiesta di rimborso",
+          "05/10/2026",
+          "Da fare",
+          "Giustificativi controllati",
+          "Finanziaria",
+          "C11A26000010006",
+          "Atto di concessione n. 52/2026",
+          "No"
+        ],
+        [
+          "Laboratori Brina",
+          "Verifica delle attività e chiusura del progetto",
+          "30/11/2026",
+          "Da fare",
+          "Attività documentate e relazione finale predisposta",
+          "Amministrativa",
+          "C11A26000010006",
+          "Convenzione attuativa",
+          "No"
+        ],
+        [
+          "Restauro Lino",
+          "Richiesta e riscossione del saldo",
+          "09/10/2026",
+          "Da preparare",
+          "Importo atteso: € 18.000",
+          "Finanziaria",
+          "C11A26000010007",
+          "Bando regionale «Spazi culturali»",
+          "No"
+        ],
+        [
+          "Restauro Lino",
+          "Fine lavori e approvazione del verbale di chiusura",
+          "30/11/2026",
+          "Da fare",
+          "Lavori conclusi e verbale conservato",
+          "Amministrativa",
+          "C11A26000010007",
+          "Decreto di concessione n. 214/2026",
+          "No"
         ]
       ],
       "form": [
@@ -277,8 +484,35 @@
         "Attività",
         "Data",
         "Stato",
-        "Verifica"
-      ]
+        "Verifica",
+        "Ambito",
+        "CUP"
+      ],
+      "behavior": {
+        "v": 1,
+        "rowRules": [
+          {
+            "column": 5,
+            "when": "equals",
+            "value": "Amministrativa",
+            "tone": "success",
+            "label": "Amministrativa"
+          },
+          {
+            "column": 5,
+            "when": "equals",
+            "value": "Finanziaria",
+            "tone": "info",
+            "label": "Finanziaria"
+          }
+        ],
+        "filters": [
+          {
+            "column": 5,
+            "kind": "values"
+          }
+        ]
+      }
     },
     {
       "id": "flussi-e-rendiconti",
@@ -303,7 +537,9 @@
         "Movimento o rendiconto",
         "Importo",
         "Data prevista",
-        "Stato"
+        "Stato",
+        "Area",
+        "CUP"
       ],
       "rows": [
         [
@@ -311,56 +547,72 @@
           "Richiesta di acconto",
           "€ 20.400",
           "22/09/2026",
-          "Da richiedere"
+          "Da richiedere",
+          "Finanziaria",
+          "C11A26000010002"
         ],
         [
           "Percorsi Nubi",
           "Rendiconto intermedio",
           "€ 12.600",
           "25/09/2026",
-          "Da inviare"
+          "Da inviare",
+          "Finanziaria",
+          "C11A26000010003"
         ],
         [
           "Archivio Seta",
           "Prima tranche",
           "€ 27.000",
           "29/09/2026",
-          "In attesa"
+          "In attesa",
+          "Finanziaria",
+          "C11A26000010004"
         ],
         [
           "Laboratori Brina",
           "Verifica delle spese",
           "€ 8.200",
           "05/10/2026",
-          "Da controllare"
+          "Da controllare",
+          "Tecnica",
+          "C11A26000010006"
         ],
         [
           "Restauro Lino",
           "Richiesta di saldo",
           "€ 18.000",
           "09/10/2026",
-          "Da preparare"
+          "Da preparare",
+          "Tecnica",
+          "C11A26000010007"
         ],
         [
           "Rassegna Lume",
           "Rendiconto finale",
           "€ 42.000",
           "18/10/2026",
-          "Da pianificare"
+          "Da pianificare",
+          "Finanziaria",
+          "C11A26000010001"
         ],
         [
           "Festival Riva",
           "Anticipo previsto",
           "€ 15.000",
           "02/11/2026",
-          "Non assegnato"
+          "Non assegnato",
+          "Finanziaria",
+          "C11A26000010005"
         ],
         [
           "Sentieri Alba",
           "Rendiconto finale",
           "€ 31.000",
           "12/11/2026",
-          "Da pianificare"
+          "Da pianificare",
+          "Finanziaria",
+          "C11A26000010008"
         ]
       ],
       "form": [
@@ -369,12 +621,38 @@
         "Importo",
         "Data prevista",
         "Stato"
-      ]
+      ],
+      "behavior": {
+        "v": 1,
+        "filters": [
+          {
+            "column": 5,
+            "kind": "values"
+          }
+        ]
+      }
     }
   ],
   "layout": "cruscotto",
   "theme": {
     "palette": "prugna",
     "fonts": "editoriale"
-  }
+  },
+  "custom": [
+    {
+      "name": "FlagAdempimento",
+      "title": "Flag di completamento",
+      "description": "Consente di completare o riaprire un adempimento con un clic.",
+      "role": "cell",
+      "pageId": "scadenze-e-adempimenti",
+      "column": "Adempimento completato"
+    },
+    {
+      "name": "SincronizzazioneAdempimenti",
+      "title": "Avanzamento automatico",
+      "description": "Sincronizza lo stato dei finanziamenti con gli adempimenti collegati per CUP, preservando la fase precedente alla concessione.",
+      "role": "section",
+      "position": "bottom"
+    }
+  ]
 }
