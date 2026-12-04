@@ -6,7 +6,7 @@
     {
       "id": "quadro-finanziamenti",
       "title": "Quadro dei finanziamenti",
-      "description": "Una vista rapida su scadenze, atti e rendicontazioni da seguire.",
+      "description": "Un quadro sintetico per finanziamento: fase, area, CUP, importo e date principali da rispettare.",
       "metrics": [
         {
           "label": "Finanziamenti aperti",
@@ -27,13 +27,13 @@
       ],
       "columns": [
         "Finanziamento",
-        "Stato",
-        "Prossima scadenza",
+        "Fase",
+        "Scadenza domanda",
         "Importo assegnato",
-        "Controllo da fare",
         "Area",
         "CUP",
-        "Stato di riferimento"
+        "Scadenza avvio",
+        "Scadenza rendiconto"
       ],
       "rows": [
         [
@@ -41,88 +41,91 @@
           "In attesa",
           "18/09/2026",
           "€ 42.000",
-          "Verificare atto di partecipazione",
           "Amministrativa",
           "C11A26000010001",
-          "In attesa"
+          "30/10/2026",
+          "30/11/2026"
         ],
         [
           "Spazi Vela",
-          "Finanziato",
+          "In attesa",
           "22/09/2026",
           "€ 68.000",
-          "Preparare richiesta di acconto",
           "Tecnica",
           "C11A26000010002",
-          "Finanziato"
+          "15/11/2026",
+          "15/12/2026"
         ],
         [
           "Percorsi Nubi",
           "Rendicontazione",
           "25/09/2026",
           "€ 31.500",
-          "Caricare spese del primo periodo",
           "Finanziaria",
           "C11A26000010003",
-          "Rendicontazione"
+          "20/10/2026",
+          "30/11/2026"
         ],
         [
           "Archivio Seta",
-          "Finanziato",
+          "In attesa",
           "29/09/2026",
           "€ 54.000",
-          "Adottare atto di avvio",
           "Amministrativa",
           "C11A26000010004",
-          "Finanziato"
+          "05/11/2026",
+          "20/12/2026"
         ],
         [
           "Festival Riva",
           "Da partecipare",
           "02/10/2026",
           "—",
-          "Approvare domanda di partecipazione",
           "Amministrativa",
           "C11A26000010005",
-          "Da partecipare"
+          "18/11/2026",
+          "15/12/2026"
         ],
         [
           "Laboratori Brina",
           "Rendicontazione",
           "05/10/2026",
           "€ 27.000",
-          "Controllare giustificativi",
           "Finanziaria",
           "C11A26000010006",
-          "Rendicontazione"
+          "12/11/2026",
+          "30/11/2026"
         ],
         [
           "Restauro Lino",
-          "Finanziato",
+          "In attesa",
           "09/10/2026",
           "€ 83.000",
-          "Inviare richiesta di saldo",
           "Tecnica",
           "C11A26000010007",
-          "Finanziato"
+          "25/10/2026",
+          "20/12/2026"
         ],
         [
           "Sentieri Alba",
-          "In attesa",
+          "Da partecipare",
           "12/10/2026",
           "—",
-          "Verificare requisiti del bando",
           "Tecnica",
           "C11A26000010008",
-          "In attesa"
+          "22/11/2026",
+          "15/12/2026"
         ]
       ],
       "form": [
         "Finanziamento",
-        "Stato",
-        "Prossima scadenza",
+        "Fase",
+        "Scadenza domanda",
         "Importo assegnato",
-        "Controllo da fare"
+        "Area",
+        "CUP",
+        "Scadenza avvio",
+        "Scadenza rendiconto"
       ],
       "behavior": {
         "v": 1,
@@ -144,8 +147,18 @@
         ],
         "filters": [
           {
-            "column": 5,
+            "column": 4,
             "kind": "values"
+          }
+        ],
+        "fields": [
+          {
+            "column": 1,
+            "options": [
+              "Da partecipare",
+              "In attesa",
+              "Rendicontazione"
+            ]
           }
         ]
       }
@@ -511,6 +524,21 @@
             "column": 5,
             "kind": "values"
           }
+        ],
+        "fields": [
+          {
+            "column": 4,
+            "options": [
+              "Verificare i requisiti del bando",
+              "Controllare gli allegati richiesti",
+              "Adottare o verificare l'atto",
+              "Raccogliere spese e ricevute",
+              "Controllare i giustificativi",
+              "Documentare le attività svolte",
+              "Predisporre il rendiconto",
+              "Conservare il verbale di chiusura"
+            ]
+          }
         ]
       }
     },
@@ -645,7 +673,7 @@
       "description": "Colora lo stato e mantiene la sincronizzazione con gli adempimenti.",
       "role": "cell",
       "pageId": "quadro-finanziamenti",
-      "column": "Stato"
+      "column": "Fase"
     },
     {
       "name": "StatoAtti",
